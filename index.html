@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atul Harsha - AI & Product Leader | Interactive Portfolio</title>
+    
+    <!-- SEO & Social Sharing Meta Tags -->
+    <meta name="description" content="Explore the interactive portfolio of Atul Harsha, a Senior Content Manager and Product Owner with 9+ years of experience in AI, EdTech, and SEO. Discover projects, skills, and experience." />
+    <meta name="keywords" content="Atul Harsha, Portfolio, AI, Product Owner, Content Manager, EdTech, SEO, Machine Learning, LLM, Generative AI" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Atul Harsha - AI & Product Leader | Interactive Portfolio" />
+    <meta property="og:description" content="Explore the interactive portfolio of Atul Harsha, a Senior Content Manager and Product Owner with 9+ years of experience in AI, EdTech, and SEO." />
+    <meta property="og:image" content="https://picsum.photos/seed/atul-harsha-portfolio/1200/630" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Atul Harsha - AI & Product Leader | Interactive Portfolio" />
+    <meta property="twitter:description" content="Explore the interactive portfolio of Atul Harsha, a Senior Content Manager and Product Owner with 9+ years of experience in AI, EdTech, and SEO." />
+    <meta property="twitter:image" content="https://picsum.photos/seed/atul-harsha-portfolio/1200/630" />
+
+    <link rel="dns-prefetch" href="https://api.dicebear.com">
+    <link rel="preload" as="image" href="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=nick-fury&backgroundColor=4f46e5&radius=6">
+    <link rel="preload" as="image" href="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=tony-stark&backgroundColor=0891b2&radius=6">
+    <link rel="preload" as="image" href="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=doctor-strange&backgroundColor=059669&radius=6">
+    <link rel="preload" as="image" href="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=loki&backgroundColor=be123c&radius=6">
+    <link rel="preload" as="image" href="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=peter-parker&backgroundColor=4b5563&radius=6">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg-main: #000000;
+        --bg-secondary: #101010;
+        --bg-tertiary: #181818;
+        --text-primary: #ffffff;
+        --text-secondary: #e5e7eb;
+        --text-muted: #9ca3af;
+        --accent-primary: #e50914;
+        --accent-secondary: #b91c1c;
+        --accent-glow: rgba(229, 9, 20, 0.5);
+
+        /* New Theme Variables */
+        --border-primary: rgba(255, 255, 255, 0.2);
+        --border-secondary: rgba(255, 255, 255, 0.1);
+        --translucent-bg: rgba(0, 0, 0, 0.5);
+        --card-bg: #1f2937;
+        --input-bg: rgba(255, 255, 255, 0.1);
+        --input-border: rgba(255, 255, 255, 0.2);
+        --tag-bg: rgba(75, 85, 99, 0.8);
+        --scrollbar-thumb: #333;
+        --prose-code-bg: rgba(255, 255, 255, 0.1);
+      }
+      html.light {
+        --bg-main: #f5f5f5;
+        --bg-secondary: #ffffff;
+        --bg-tertiary: #e5e5e5;
+        --text-primary: #141414;
+        --text-secondary: #374151;
+        --text-muted: #6b7280;
+        /* Accent remains red for branding */
+        --accent-primary: #e50914;
+        --accent-secondary: #b91c1c;
+        --accent-glow: rgba(229, 9, 20, 0.5);
+
+        --border-primary: #d4d4d4;
+        --border-secondary: #e5e5e5;
+        --translucent-bg: rgba(255, 255, 255, 0.7);
+        --card-bg: #ffffff;
+        --input-bg: rgba(0, 0, 0, 0.05);
+        --input-border: #d4d4d4;
+        --tag-bg: #e5e7eb;
+        --scrollbar-thumb: #a3a3a3;
+        --prose-code-bg: rgba(0, 0, 0, 0.05);
+      }
+      html.cyberpunk {
+        --bg-main: #0d0221;
+        --bg-secondary: #100a26;
+        --bg-tertiary: #241734;
+        --text-primary: #00f0ff;
+        --text-secondary: #f0f8ff;
+        --text-muted: #a49fc8;
+        --accent-primary: #ff00c1;
+        --accent-secondary: #da00ff;
+        --accent-glow: rgba(255, 0, 193, 0.6);
+
+        --border-primary: rgba(0, 240, 255, 0.3);
+        --border-secondary: rgba(0, 240, 255, 0.15);
+        --translucent-bg: rgba(13, 2, 33, 0.6);
+        --card-bg: #100a26;
+        --input-bg: rgba(0, 240, 255, 0.1);
+        --input-border: rgba(0, 240, 255, 0.3);
+        --tag-bg: rgba(255, 0, 193, 0.2);
+        --scrollbar-thumb: #ff00c1;
+        --prose-code-bg: rgba(0, 240, 255, 0.1);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--bg-main);
+        background-image: linear-gradient(to bottom, var(--bg-main), var(--bg-secondary) 150vh);
+        color: var(--text-primary);
+        overflow-x: hidden;
+        transition: background-color 0.5s ease, color 0.5s ease;
+      }
+      .font-bebas {
+        font-family: 'Bebas Neue', sans-serif;
+      }
+      .font-fira {
+        font-family: 'Fira Code', monospace;
+      }
+      .carousel-scrollbar::-webkit-scrollbar {
+        height: 6px;
+        width: 6px;
+      }
+      .carousel-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .carousel-scrollbar::-webkit-scrollbar-thumb {
+        background: var(--scrollbar-thumb);
+        border-radius: 10px;
+      }
+      .carousel-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #555; /* Keep this simple */
+      }
+      .carousel-scrollbar {
+        scrollbar-width: thin;
+        scrollbar-color: var(--scrollbar-thumb) transparent;
+      }
+      .text-shadow { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.45); }
+      .text-shadow-lg { text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6); }
+
+      /* Animations */
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes fadeInSubtle { from { opacity: 0; transform: translateY(1rem); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes scaleIn { from { transform: scale(0.95) translateY(1rem); opacity: 0; } to { transform: scale(1) translateY(0); opacity: 1; } }
+      @keyframes kenburns { 0% { transform: scale(1.1) translate(0, 0); } 100% { transform: scale(1.15) translate(-1%, 1%); } }
+      @keyframes loading-bar { 0% { transform: translateX(-101%); } 100% { transform: translateX(0%); } }
+      @keyframes pulse-glow {
+        0%, 100% { box-shadow: 0 0 15px var(--accent-glow); transform: scale(1); }
+        50% { box-shadow: 0 0 25px var(--accent-glow); transform: scale(1.1); }
+      }
+      @keyframes subtle-pulse {
+        0%, 100% { transform: scale(1); box-shadow: 0 0 15px rgba(255, 255, 255, 0.2); }
+        50% { transform: scale(1.03); box-shadow: 0 0 25px rgba(255, 255, 255, 0.4); }
+      }
+      @keyframes search-in {
+        from { opacity: 0; transform: scale(0.98) translateY(-10px); }
+        to { opacity: 1; transform: scale(1) translateY(0); }
+      }
+      @keyframes subtle-glow-fade {
+        0% { box-shadow: 0 0 40px -10px transparent; }
+        50% { box-shadow: 0 0 50px -5px var(--accent-glow); }
+        100% { box-shadow: 0 0 40px -10px transparent; }
+      }
+      
+      .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+      .animate-fade-in-subtle { animation: fadeInSubtle 0.6s ease-out forwards; }
+      .animate-scale-in { animation: scaleIn 0.4s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+      .animate-ken-burns { animation: kenburns 30s ease-out infinite alternate; }
+      .animate-loading-bar { animation: loading-bar 3s ease-out forwards; }
+      .animate-pulse-glow { animation: pulse-glow 2.5s infinite ease-in-out; }
+      .animate-subtle-pulse { animation: subtle-pulse 3s infinite ease-in-out; }
+      .animate-search-in { animation: search-in 0.3s ease-out forwards; }
+      .animate-subtle-glow { animation: subtle-glow-fade 3s ease-in-out forwards; }
+
+
+      /* Startup Animation */
+      @keyframes netflix-intro {
+        0% { transform: scale(1.5); opacity: 0; }
+        20% { transform: scale(1.8); opacity: 1; }
+        50% { transform: scale(1.7); opacity: 1; }
+        100% { transform: scale(40); opacity: 0; }
+      }
+      .netflix-n {
+        position: relative;
+        color: var(--accent-primary);
+        font-size: 10rem;
+        font-weight: 900;
+        transform-origin: center;
+        animation: netflix-intro 2.5s ease-out forwards;
+      }
+      .netflix-n::before, .netflix-n::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 50%;
+        background: var(--accent-primary);
+        width: 17%;
+        height: 100%;
+        transform: translateX(-50%);
+      }
+      .netflix-n::before {
+        left: 21%;
+        transform: skewX(22deg) translateX(-50%);
+      }
+      .netflix-n::after {
+        left: 79%;
+        transform: skewX(-22deg) translateX(-50%);
+      }
+      
+      /* Staggered Text Reveal */
+      .stagger-reveal > * {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInSubtle 0.6s ease-out forwards;
+      }
+
+      /* Hero Spotlight */
+      .hero-spotlight {
+        background: radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+      }
+      
+      /* Top Pick Badge */
+      .top-pick-badge { position: absolute; top: 0; left: 0; width: 80px; height: 80px; overflow: hidden; z-index: 1; }
+      .top-pick-badge::before { content: 'Top Pick'; position: absolute; width: 120px; background: var(--accent-secondary); color: white; text-align: center; font-weight: bold; font-size: 0.75rem; line-height: 1.25rem; transform: rotate(-45deg) translateY(-20px) translateX(-35px); box-shadow: 0 2px 5px rgba(0,0,0,0.3); }
+
+      /* Dynamic Carousel Hover Effect */
+      .carousel-items:hover > * {
+        transform: scale(0.95);
+        opacity: 0.6;
+        filter: grayscale(50%);
+      }
+
+      .carousel-items > *:hover, .card-focus {
+        transform: scale(1.1) translateY(-8px) !important;
+        opacity: 1 !important;
+        filter: grayscale(0) !important;
+        box-shadow: 0 0 15px var(--accent-glow);
+        z-index: 10;
+      }
+
+      .persona-highlight {
+        background-color: var(--accent-glow);
+        box-shadow: 0 0 8px var(--accent-glow);
+        border-radius: 9999px;
+        padding: 0.25rem 0.75rem;
+      }
+
+      .nav-active {
+        color: var(--text-primary) !important;
+        font-weight: 700;
+      }
+      
+      /* Skill Galaxy Styles */
+      .perspective-1000 {
+          perspective: 1000px;
+      }
+      .bg-stars {
+          background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+          background-color: var(--bg-main);
+      }
+      @keyframes move-stars {
+          from { background-position: 0 0; }
+          to { background-position: -10000px 5000px; }
+      }
+      .animate-move-stars {
+        animation: move-stars 200s linear infinite;
+      }
+      @keyframes pulse-orb {
+        0%, 100% {
+          border-color: rgba(255, 255, 255, 0.5);
+          box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+        }
+        50% {
+          border-color: rgba(255, 255, 255, 1);
+          box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+      }
+      .animate-pulse-orb {
+        animation: pulse-orb 3s infinite ease-in-out;
+      }
+      
+      /* Sheen Effect for Profile Selection */
+      .profile-card-sheen {
+        position: relative;
+        overflow: hidden;
+      }
+      .profile-card-sheen::after {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -100%;
+        width: 75%;
+        height: 200%;
+        background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.2) 50%, rgba(255, 255, 255, 0) 100%);
+        transform: skewX(-25deg);
+        transition: left 0.8s ease-in-out;
+      }
+      .profile-card-sheen:hover::after {
+        left: 125%;
+      }
+      
+      /* Print styles for Resume Page */
+      @media print {
+        .no-print {
+          display: none !important;
+        }
+        html, body {
+          background-image: none !important;
+          background-color: #ffffff !important;
+          color: #000000 !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .resume-body {
+          margin: 0;
+          padding: 0;
+          border: none;
+          box-shadow: none;
+        }
+        .resume-link {
+            color: #0000ee !important;
+            text-decoration: underline;
+        }
+      }
+
+      /* --- NEW: Voice Assistant UI v2 --- */
+      .text-glow-red { text-shadow: 0 0 8px var(--accent-glow), 0 0 10px var(--accent-glow); }
+      .text-glow-cyan { text-shadow: 0 0 8px rgba(0, 240, 255, 0.8), 0 0 10px rgba(0, 240, 255, 0.6); }
+      .text-glow-yellow { text-shadow: 0 0 8px rgba(250, 204, 21, 0.8), 0 0 10px rgba(250, 204, 21, 0.6); }
+
+      @keyframes boot-scanline {
+        0% { transform: translateY(-100%); }
+        100% { transform: translateY(100%); }
+      }
+      .boot-scanline {
+        position: absolute;
+        top: 0; left: 0; right: 0; height: 3px;
+        background: linear-gradient(to bottom, transparent, var(--accent-glow), transparent);
+        animation: boot-scanline 1.5s ease-in-out forwards;
+        z-index: 2;
+      }
+      @keyframes boot-vignette {
+        0% { box-shadow: inset 0 0 200px 50px var(--bg-main); }
+        100% { box-shadow: inset 0 0 0 0 var(--bg-main); }
+      }
+      .boot-vignette {
+        animation: boot-vignette 1.8s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+      }
+      
+      @keyframes transcript-in {
+        from { opacity: 0; transform: translateY(5px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-transcript-in { animation: transcript-in 0.3s ease-out forwards; }
+      
+      /* --- NEW: Prose styles for Markdown --- */
+      .prose { color: var(--text-secondary); line-height: 1.6; }
+      .prose h1, .prose h2, .prose h3 { font-weight: 700; color: var(--text-primary); margin-top: 1em; margin-bottom: 0.5em; }
+      .prose h1 { font-size: 1.5em; } .prose h2 { font-size: 1.25em; } .prose h3 { font-size: 1.1em; }
+      .prose p { margin: 0.75em 0; }
+      .prose strong { color: var(--text-primary); font-weight: 600; }
+      .prose em { font-style: italic; }
+      .prose ul { list-style-type: disc; padding-left: 1.5rem; margin: 0.75em 0; }
+      .prose li { margin-top: 0.25em; }
+      .prose blockquote { border-left: 3px solid var(--accent-secondary); padding-left: 1rem; margin: 1em 0; color: var(--text-muted); font-style: italic; }
+      .prose code { background-color: var(--prose-code-bg); padding: 0.2em 0.4em; margin: 0; border-radius: 0.25rem; font-family: 'Fira Code', monospace; font-size: 0.9em; }
+      .prose pre { background-color: var(--bg-main); padding: 1em; border-radius: 0.5rem; overflow-x: auto; border: 1px solid var(--border-primary); }
+      .prose pre code { background-color: transparent; padding: 0; }
+      .prose > :first-child { margin-top: 0; }
+      .prose > :last-child { margin-bottom: 0; }
+      .prose-sm { font-size: 0.9rem; }
+      .prose-blockquote p { margin: 0; }
+      .max-w-none { max-width: none; }
+
+      /* --- NEW: Director's Cut Player --- */
+      @keyframes subtitle-word-in {
+        from { opacity: 0; transform: translateY(3px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .subtitle-word {
+        display: inline-block;
+        opacity: 0;
+        animation: subtitle-word-in 0.3s ease-out forwards;
+      }
+      @keyframes player-fade-in {
+        from { opacity: 0; transform: scale(1.05); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      .animate-player-fade-in {
+        animation: player-fade-in 0.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+      }
+      
+      /* --- NEW: Why Hire Me 3D Card --- */
+      .whm-grid {
+        perspective: 1000px;
+      }
+      .whm-card {
+        transform-style: preserve-3d;
+        transform: rotateX(var(--rotateX, 0)) rotateY(var(--rotateY, 0));
+      }
+
+      /* --- NEW: Call To Action Button --- */
+      .main-cta-button {
+        background-color: var(--text-primary);
+        color: var(--bg-main);
+      }
+      .main-cta-button .icon {
+        color: var(--accent-primary);
+      }
+
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0"
+  }
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

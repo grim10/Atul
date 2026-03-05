@@ -1,0 +1,7 @@
+{
+  "name": "Atul Harsha - Interactive Portfolio",
+  "description": "An interactive, Netflix-style portfolio showcasing the experience and skills of Atul Harsha, featuring an AI-powered chat assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
